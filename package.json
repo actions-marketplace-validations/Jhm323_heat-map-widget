@@ -1,0 +1,10 @@
+{
+  "name": "heat-map-widget",
+  "version": "1.0.0",
+  "description": "Draw your GitHub contributions as drum sheet music.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
