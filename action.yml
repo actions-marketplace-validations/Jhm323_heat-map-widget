@@ -1,0 +1,32 @@
+name: Commit Rhythm
+description: Draw your GitHub contributions as drum sheet music, one note per day, one beat per week.
+author: J. Holden Moore
+branding:
+  icon: music
+  color: orange
+
+inputs:
+  username:
+    description: GitHub username whose contributions to draw.
+    required: false
+    default: ${{ github.repository_owner }}
+  token:
+    description: Token used to read the contribution calendar. The default GITHUB_TOKEN works.
+    required: false
+    default: ${{ github.token }}
+  output:
+    description: Where to write the SVG, relative to the repo root.
+    required: false
+    default: commit-rhythm.svg
+  weeks:
+    description: How many recent weeks to draw (4 to 52). One beat per week, four beats per bar.
+    required: false
+    default: "16"
+  title:
+    description: Title printed at the top of the staff.
+    required: false
+    default: COMMIT RHYTHM
+
+runs:
+  using: node24
+  main: src/main.mjs
